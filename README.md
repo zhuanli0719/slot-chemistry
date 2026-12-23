@@ -43,6 +43,11 @@ Edit `config/slot_chemistry.json` on the server (or in your local game directory
 }
 ```
 
+## Documentation
+
+- Full mechanics, 9×4 grid layout, and FAQ: [Wiki](docs/WIKI.md)
+- Release history and verified build checksums: [Changelog](CHANGELOG.md)
+
 ## License and AI Disclosure
 
 [MIT License](LICENSE). AI assisted with the code and documentation. The changes follow the project review checklist and are tested in a real Minecraft client. The icon is drawn entirely in code by `qa/Icon.java`. No AI-generated images are used.
@@ -89,6 +94,11 @@ Edit `config/slot_chemistry.json` on the server (or in your local game directory
 - `safeModeOnly`：默认 `false`，设为 `true` 关闭全部危险反应。
 - `scanIntervalTicks`：发现新反应的扫描间隔，默认 20，必须为正整数，不改变配方耗时。
 - `enabledReactions`：以上表中的反应 ID 为键，默认全部开启。将某项设为 `false` 可单独关闭。
+
+## 文档
+
+- 完整机制、9×4 网格说明与常见问题：[Wiki](docs/WIKI.md)
+- 版本更新与三版构建校验值：[Changelog](CHANGELOG.md)
 
 ## 许可与 AI 辅助声明
 
