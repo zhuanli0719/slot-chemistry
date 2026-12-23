@@ -4,7 +4,15 @@ Turn your inventory into a pocket laboratory. Place ingredients side by side or 
 
 ## Installation
 
-Minecraft 26.3 · Fabric Loader >= 0.19.5 · Fabric API · Java 25. Put the mod and Fabric API in `mods/`. In multiplayer, install on the server for reactions and on clients for tooltips and translations.
+Choose the official build that matches your Minecraft version and mod loader.
+
+| Minecraft | Loader | Required API | Java |
+|---|---|---|---|
+| 26.3 | Fabric Loader >= 0.19.5 | Fabric API | 25 |
+| 26.4.1 | Fabric Loader >= 0.19.5 | Fabric API | 25 |
+| 1.21.1 | NeoForge 21.1.x | — | 21 |
+
+Put the matching mod JAR in `mods/`. For Fabric, also put Fabric API in `mods/`. In multiplayer, install on the server for reactions and on clients for tooltips and translations.
 
 ## Recipes
 
@@ -47,7 +55,15 @@ Edit `config/slot_chemistry.json` on the server (or in your local game directory
 
 ## 安装
 
-需要 Minecraft 26.3、Fabric Loader >= 0.19.5、Fabric API 和 Java 25。将模组和 Fabric API 放入 `mods/`。多人游戏由服务端执行反应，客户端安装后可显示物品提示和本地化文本。
+请选择与 Minecraft 版本和加载器匹配的正式构建。
+
+| Minecraft | 加载器 | 必需的 API | Java |
+|---|---|---|---|
+| 26.3 | Fabric Loader >= 0.19.5 | Fabric API | 25 |
+| 26.4.1 | Fabric Loader >= 0.19.5 | Fabric API | 25 |
+| 1.21.1 | NeoForge 21.1.x | — | 21 |
+
+将对应版本的模组 JAR 放入 `mods/`。使用 Fabric 时，还需将 Fabric API 放入 `mods/`。多人游戏由服务端执行反应，客户端安装后可显示物品提示和本地化文本。
 
 ## 反应表
 
