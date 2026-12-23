@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "slot_chemistry",
+  "version": "1.0.0+26.3",
+  "name": "SlotChemistry",
+  "description": "Turn adjacent inventory slots into a pocket laboratory with six useful reactions and four timed hazards.",
+  "authors": ["zhuanli0719"],
+  "contact": {
+    "homepage": "https://github.com/zhuanli0719/slot-chemistry",
+    "sources": "https://github.com/zhuanli0719/slot-chemistry",
+    "issues": "https://github.com/zhuanli0719/slot-chemistry/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/slot_chemistry/icon.png",
+  "environment": "*",
+  "entrypoints": {"main":["io.github.zhuanli0719.slotchemistry.SlotChemistry"],"client":["io.github.zhuanli0719.slotchemistry.Client"]},
+  "depends": {"fabricloader":">=0.19.5","minecraft":"26.3","java":">=25","fabric-api":"*"}
+}

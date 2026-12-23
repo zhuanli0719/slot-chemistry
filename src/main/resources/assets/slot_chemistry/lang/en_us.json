@@ -1,0 +1,15 @@
+{
+  "slot_chemistry.pocket_smelt": "Pocket Smelting",
+  "slot_chemistry.wet_concrete": "Wet Concrete",
+  "slot_chemistry.pocket_farm": "Pocket Farm",
+  "slot_chemistry.craft_firework": "Firework Crafting",
+  "slot_chemistry.bone_bloom": "Bone Bloom",
+  "slot_chemistry.ice_chill": "Ice Chill",
+  "slot_chemistry.pocket_tnt": "Pocket TNT",
+  "slot_chemistry.ender_warp": "Ender Warp",
+  "slot_chemistry.melt_ice": "Melting Ice",
+  "slot_chemistry.static_shock": "Static Shock",
+  "slot_chemistry.tooltip": "⚗ Slot Chemistry: Reacts with adjacent items",
+  "slot_chemistry.warning": "⚠ %s in %s s! Separate the items!",
+  "slot_chemistry.done": "⚗ %s complete"
+}

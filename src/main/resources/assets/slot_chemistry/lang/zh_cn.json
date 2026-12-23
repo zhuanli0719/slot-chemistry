@@ -1,0 +1,15 @@
+{
+  "slot_chemistry.pocket_smelt": "口袋烧炼",
+  "slot_chemistry.wet_concrete": "混凝土硬化",
+  "slot_chemistry.pocket_farm": "口袋农场",
+  "slot_chemistry.craft_firework": "制作烟花",
+  "slot_chemistry.bone_bloom": "骨粉催生",
+  "slot_chemistry.ice_chill": "蓝冰凝结",
+  "slot_chemistry.pocket_tnt": "口袋爆炸",
+  "slot_chemistry.ender_warp": "末影瞬移",
+  "slot_chemistry.melt_ice": "冰块融化",
+  "slot_chemistry.static_shock": "静电冲击",
+  "slot_chemistry.tooltip": "⚗ 口袋炼金：与相邻槽位物品发生反应",
+  "slot_chemistry.warning": "⚠ %s：还剩 %s 秒！快移开物品！",
+  "slot_chemistry.done": "⚗ %s完成"
+}

@@ -1,0 +1,9 @@
+.gradle/
+build/
+run/
+qa-run/
+qa-safe-run/
+.idea/
+*.iml
+CODEX_HANDOFF.md
+codex-prompt.txt

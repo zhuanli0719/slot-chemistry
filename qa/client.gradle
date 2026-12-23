@@ -1,0 +1,37 @@
+def qaDir = project.hasProperty('safeQA') ? 'qa-safe-run' : 'qa-run'
+tasks.register('compileQA', JavaCompile) {
+    dependsOn clientClasses
+    source = fileTree('qa/java')
+    classpath = sourceSets.client.runtimeClasspath
+    destinationDirectory = layout.buildDirectory.dir('qa/classes')
+}
+tasks.register('qaJar', Jar) {
+    from compileQA
+    from 'qa/resources'
+    archiveFileName = 'chem-qa.jar'
+    destinationDirectory = file(qaDir + '/mods')
+}
+loom.runs.client {
+    runDir qaDir
+    if (project.hasProperty('safeQA')) vmArg '-Dchem.safeQA=true'
+    vmArg '-Dfabric.client.gametest'
+    vmArg '-Dfabric.client.gametest.modid=chem_qa'
+    vmArg '-Dfabric.client.gametest.testModResourcesPath=' + file('qa/resources').absolutePath
+    vmArg '-Duser.home=G:/Temp/sc-home'
+    vmArg '-Xmx4G'
+    vmArg '-XX:TieredStopAtLevel=1'
+}
+tasks.named('runClient') {
+    dependsOn qaJar, jar
+    if (project.hasProperty('safeQA')) {
+        doFirst {
+            copy {
+                from 'qa/safe/slot_chemistry.json'
+                into file(qaDir + '/config')
+            }
+        }
+    }
+    def excluded = sourceSets.main.output.files + sourceSets.client.output.files
+    def deps = classpath.files.findAll { !excluded.contains(it) }
+    classpath = files(tasks.jar.archiveFile, deps)
+}
